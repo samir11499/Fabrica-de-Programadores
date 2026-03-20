@@ -1,0 +1,1 @@
+Quais são as principais diferenças entre linguagens de baixo e alto nível, como essas diferenças influenciam a forma de desenvolver e compreender um programa?
