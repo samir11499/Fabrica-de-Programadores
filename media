@@ -1,0 +1,36 @@
+ real numero_1 
+    real numero_2
+    real resultado
+
+    escreva("digite o primeiro numero: ")
+    leia(numero_1)
+
+    escreva("digite o segundo numero: ")
+    leia(numero_2)
+
+    resultado = numero_1 / numero_2
+
+    escreva("A divisão dos numeros é: ",resultado)
+
+
+cadeia nome_aluno
+    real nota1
+    real nota2
+    real nota3
+    real media
+
+    escreva("digite o nome do aluno: ")
+    leia(nome_aluno)
+
+    escreva("digite nota 1: ")
+    leia(nota1)
+
+    escreva("digite nota 2: ")
+    leia(nota2)
+
+    escreva("digite nota 3: ")
+    leia(nota3 )
+
+    media = (nota1 + nota2 + nota3) / 3
+
+    escreva("A soma das notas é: ",media)
